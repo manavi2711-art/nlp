@@ -1,0 +1,805 @@
+[
+  {
+    "id": "FAQ001",
+    "intent": "order_status",
+    "category": "Orders",
+    "question": "How can I track my order?",
+    "answer": "You can track your order from 'My Orders' > select the order > 'Track'. A tracking link is also sent to you by SMS and email as soon as the order ships.",
+    "keywords": [
+      "track",
+      "tracking",
+      "where",
+      "order",
+      "parcel",
+      "package",
+      "shipment"
+    ]
+  },
+  {
+    "id": "FAQ002",
+    "intent": "order_status",
+    "category": "Orders",
+    "question": "How long does delivery usually take?",
+    "answer": "Standard delivery takes 3-7 business days. Metro cities usually receive orders in 2-4 business days, and Express Delivery takes 1-2 business days.",
+    "keywords": [
+      "how long",
+      "delivery time",
+      "days",
+      "arrive",
+      "when",
+      "usually"
+    ]
+  },
+  {
+    "id": "FAQ003",
+    "intent": "order_status",
+    "category": "Orders",
+    "question": "What do the different order statuses mean?",
+    "answer": "Processing: we are preparing your order. Shipped: it has left our warehouse. Out for Delivery: the courier will deliver it today. Delivered: the package has been handed over.",
+    "keywords": [
+      "status",
+      "mean",
+      "processing",
+      "shipped",
+      "out for delivery",
+      "stage"
+    ]
+  },
+  {
+    "id": "FAQ004",
+    "intent": "order_status",
+    "category": "Orders",
+    "question": "Why hasn't my order been shipped yet?",
+    "answer": "Most orders ship within 24-48 hours. Shipping can take a little longer during sales or if the item needs a quality check. You'll get an SMS and email as soon as it ships.",
+    "keywords": [
+      "not shipped",
+      "dispatch",
+      "processing",
+      "packed",
+      "warehouse",
+      "why"
+    ]
+  },
+  {
+    "id": "FAQ005",
+    "intent": "order_status",
+    "category": "Orders",
+    "question": "Where can I find my order ID?",
+    "answer": "Your order ID (for example ORD1024) is in the order confirmation email and SMS, and under 'My Orders' in the app or website.",
+    "keywords": [
+      "order id",
+      "order number",
+      "find",
+      "where"
+    ]
+  },
+  {
+    "id": "FAQ006",
+    "intent": "order_cancellation",
+    "category": "Cancellation",
+    "question": "How do I cancel my order?",
+    "answer": "Go to 'My Orders', select the order and tap 'Cancel'. You can cancel free of charge any time before the order is shipped.",
+    "keywords": [
+      "cancel",
+      "cancellation",
+      "procedure",
+      "how",
+      "stop order"
+    ]
+  },
+  {
+    "id": "FAQ007",
+    "intent": "order_cancellation",
+    "category": "Cancellation",
+    "question": "Can I cancel my order after it has been shipped?",
+    "answer": "Once an order is shipped it can no longer be cancelled. You can refuse the delivery when the courier arrives, or raise a return after it is delivered.",
+    "keywords": [
+      "cancel",
+      "shipped",
+      "after",
+      "already",
+      "too late"
+    ]
+  },
+  {
+    "id": "FAQ008",
+    "intent": "order_cancellation",
+    "category": "Cancellation",
+    "question": "Is there a cancellation fee?",
+    "answer": "No. Cancelling an order before it ships is completely free and the full amount is refunded.",
+    "keywords": [
+      "cancellation",
+      "fee",
+      "charge",
+      "cost",
+      "penalty"
+    ]
+  },
+  {
+    "id": "FAQ009",
+    "intent": "order_cancellation",
+    "category": "Cancellation",
+    "question": "Can I cancel only one item from my order?",
+    "answer": "Yes. In 'My Orders', open the order and choose 'Cancel' next to the item you don't want. The other items will still be delivered.",
+    "keywords": [
+      "cancel",
+      "one item",
+      "single",
+      "partial",
+      "part"
+    ]
+  },
+  {
+    "id": "FAQ010",
+    "intent": "refund_request",
+    "category": "Refunds",
+    "question": "How long does a refund take?",
+    "answer": "Refunds are initiated within 24 hours of a cancellation or a successful return pickup. UPI and wallet refunds take 1-3 business days; card and net banking refunds take 5-7 business days.",
+    "keywords": [
+      "refund",
+      "how long",
+      "time",
+      "days",
+      "timeline",
+      "when"
+    ]
+  },
+  {
+    "id": "FAQ011",
+    "intent": "refund_request",
+    "category": "Refunds",
+    "question": "How will I receive my refund?",
+    "answer": "Refunds go back to the original payment method. For Cash on Delivery orders, the refund is credited to your ShopEase wallet or, if you prefer, to your bank account.",
+    "keywords": [
+      "refund",
+      "receive",
+      "method",
+      "cash on delivery",
+      "bank",
+      "wallet",
+      "credit card"
+    ]
+  },
+  {
+    "id": "FAQ012",
+    "intent": "refund_request",
+    "category": "Refunds",
+    "question": "My refund has not been credited yet. What should I do?",
+    "answer": "Please allow up to 7 business days after the refund is initiated, as banks can take time to post it. If it still hasn't arrived after that, contact your bank with the refund reference number from your email.",
+    "keywords": [
+      "refund",
+      "not credited",
+      "not received",
+      "delayed",
+      "pending",
+      "money back"
+    ]
+  },
+  {
+    "id": "FAQ013",
+    "intent": "refund_request",
+    "category": "Refunds",
+    "question": "Are shipping charges refunded?",
+    "answer": "Shipping charges are refunded if the order is cancelled before shipping or if the item was damaged, defective or wrong. They are not refunded for change-of-mind returns.",
+    "keywords": [
+      "shipping",
+      "fee",
+      "charges",
+      "refunded",
+      "delivery charge"
+    ]
+  },
+  {
+    "id": "FAQ014",
+    "intent": "refund_request",
+    "category": "Refunds",
+    "question": "How do I request a refund?",
+    "answer": "A refund is issued automatically once you cancel an order or once a return is picked up. You don't need to raise a separate refund request.",
+    "keywords": [
+      "request",
+      "refund",
+      "claim",
+      "money back",
+      "how"
+    ]
+  },
+  {
+    "id": "FAQ015",
+    "intent": "payment_issues",
+    "category": "Payments",
+    "question": "What payment methods do you accept?",
+    "answer": "We accept UPI, credit and debit cards, net banking, ShopEase wallet, EMI on selected cards and Cash on Delivery for orders up to Rs 10,000.",
+    "keywords": [
+      "payment",
+      "methods",
+      "pay",
+      "accept",
+      "options",
+      "card",
+      "upi",
+      "net banking"
+    ]
+  },
+  {
+    "id": "FAQ016",
+    "intent": "payment_issues",
+    "category": "Payments",
+    "question": "My payment failed but money was deducted. What should I do?",
+    "answer": "Don't worry. If money was deducted but the order was not placed, the amount is automatically reversed to your account within 5-7 business days. You don't need to do anything.",
+    "keywords": [
+      "payment",
+      "failed",
+      "deducted",
+      "debited",
+      "money",
+      "not placed",
+      "transaction"
+    ]
+  },
+  {
+    "id": "FAQ017",
+    "intent": "payment_issues",
+    "category": "Payments",
+    "question": "I was charged twice for the same order.",
+    "answer": "Sometimes the bank holds the amount twice for a failed attempt. The duplicate amount is released automatically within 5-7 business days. If it isn't, please share your bank statement with our support team.",
+    "keywords": [
+      "charged twice",
+      "double",
+      "duplicate",
+      "deducted twice",
+      "extra charge"
+    ]
+  },
+  {
+    "id": "FAQ018",
+    "intent": "payment_issues",
+    "category": "Payments",
+    "question": "Is Cash on Delivery available?",
+    "answer": "Yes, Cash on Delivery is available for orders up to Rs 10,000 at most pincodes. You can check COD availability on the checkout page.",
+    "keywords": [
+      "cash on delivery",
+      "cod",
+      "pay cash",
+      "available"
+    ]
+  },
+  {
+    "id": "FAQ019",
+    "intent": "payment_issues",
+    "category": "Payments",
+    "question": "Do you offer EMI options?",
+    "answer": "Yes. EMI is available on orders above Rs 3,000 with most credit cards. No-cost EMI is offered on selected products, shown on the product page.",
+    "keywords": [
+      "emi",
+      "installment",
+      "no cost emi",
+      "monthly"
+    ]
+  },
+  {
+    "id": "FAQ020",
+    "intent": "payment_issues",
+    "category": "Payments",
+    "question": "Why was my card or UPI payment declined?",
+    "answer": "Payments are usually declined due to an incorrect OTP or PIN, insufficient balance, a daily limit, or a temporary bank server issue. Please try again after a few minutes or use another payment method.",
+    "keywords": [
+      "declined",
+      "card",
+      "upi",
+      "failed",
+      "not going through",
+      "error",
+      "gateway"
+    ]
+  },
+  {
+    "id": "FAQ021",
+    "intent": "product_information",
+    "category": "Products",
+    "question": "How can I check if a product is in stock?",
+    "answer": "The product page shows live stock status. If an item is out of stock, tap 'Notify Me' and we'll alert you as soon as it is back. You can also ask me about a specific product, such as the wireless earbuds.",
+    "keywords": [
+      "stock",
+      "available",
+      "availability",
+      "out of stock",
+      "restock",
+      "notify"
+    ]
+  },
+  {
+    "id": "FAQ022",
+    "intent": "product_information",
+    "category": "Products",
+    "question": "Do your products come with a warranty?",
+    "answer": "All electronics come with a manufacturer warranty of 6 months to 1 year, mentioned on the product page. Keep your invoice, as it is needed for warranty claims.",
+    "keywords": [
+      "warranty",
+      "guarantee",
+      "period",
+      "electronics"
+    ]
+  },
+  {
+    "id": "FAQ023",
+    "intent": "product_information",
+    "category": "Products",
+    "question": "Are the products on ShopEase genuine?",
+    "answer": "Yes. All products are sourced directly from brands or authorised sellers and every item goes through a quality check before dispatch.",
+    "keywords": [
+      "genuine",
+      "original",
+      "fake",
+      "authentic",
+      "quality"
+    ]
+  },
+  {
+    "id": "FAQ024",
+    "intent": "product_information",
+    "category": "Products",
+    "question": "Where can I find product specifications and the size guide?",
+    "answer": "Full specifications are listed under 'Product Details' on each product page. Clothing and footwear pages have a 'Size Guide' link next to the size options.",
+    "keywords": [
+      "specifications",
+      "details",
+      "features",
+      "size guide",
+      "size",
+      "dimensions"
+    ]
+  },
+  {
+    "id": "FAQ025",
+    "intent": "product_information",
+    "category": "Products",
+    "question": "Do you sell refurbished products?",
+    "answer": "No, ShopEase sells only brand-new products.",
+    "keywords": [
+      "refurbished",
+      "used",
+      "second hand",
+      "new"
+    ]
+  },
+  {
+    "id": "FAQ026",
+    "intent": "delivery_issues",
+    "category": "Delivery",
+    "question": "My order is delayed. What should I do?",
+    "answer": "Delays can happen because of weather, high order volumes or courier issues. You'll get an SMS with the revised delivery date, and you can follow the latest status using the tracking link.",
+    "keywords": [
+      "delayed",
+      "late",
+      "delay",
+      "taking long",
+      "not arrived",
+      "stuck"
+    ]
+  },
+  {
+    "id": "FAQ027",
+    "intent": "delivery_issues",
+    "category": "Delivery",
+    "question": "My order shows delivered but I didn't receive it.",
+    "answer": "Please check with your family, neighbours or building security first, as couriers sometimes hand parcels to them. If you still can't find it, we'll raise an investigation with the courier.",
+    "keywords": [
+      "delivered",
+      "not received",
+      "didn't receive",
+      "missing",
+      "never came"
+    ]
+  },
+  {
+    "id": "FAQ028",
+    "intent": "delivery_issues",
+    "category": "Delivery",
+    "question": "Can I change my delivery address after placing the order?",
+    "answer": "You can change the delivery address from 'My Orders' until the order is shipped. After shipping, the address can't be changed, but you can contact the courier using the tracking link.",
+    "keywords": [
+      "change",
+      "address",
+      "update",
+      "delivery address",
+      "wrong address"
+    ]
+  },
+  {
+    "id": "FAQ029",
+    "intent": "delivery_issues",
+    "category": "Delivery",
+    "question": "I missed my delivery. Can it be rescheduled?",
+    "answer": "The courier makes 3 delivery attempts. You can also reschedule the delivery to a convenient date using the link in your tracking SMS.",
+    "keywords": [
+      "missed",
+      "reschedule",
+      "attempt",
+      "not home",
+      "delivery date",
+      "hold"
+    ]
+  },
+  {
+    "id": "FAQ030",
+    "intent": "delivery_issues",
+    "category": "Delivery",
+    "question": "My package arrived damaged.",
+    "answer": "We're sorry about that. Please take photos of the package and product, and raise a return or replacement from 'My Orders' within 48 hours of delivery.",
+    "keywords": [
+      "damaged",
+      "torn",
+      "broken",
+      "seal",
+      "box",
+      "package",
+      "empty box"
+    ]
+  },
+  {
+    "id": "FAQ031",
+    "intent": "delivery_issues",
+    "category": "Delivery",
+    "question": "Do you deliver to my pincode?",
+    "answer": "We deliver to over 19,000 pincodes across India. Enter your pincode on any product page to check delivery availability and the expected delivery date.",
+    "keywords": [
+      "pincode",
+      "deliver",
+      "area",
+      "location",
+      "city",
+      "serviceable"
+    ]
+  },
+  {
+    "id": "FAQ032",
+    "intent": "delivery_issues",
+    "category": "Delivery",
+    "question": "Do you offer same day or weekend delivery?",
+    "answer": "Same-day delivery is available in selected metro cities for orders placed before 12 noon. Our couriers also deliver on Saturdays; Sunday delivery is available in selected cities.",
+    "keywords": [
+      "same day",
+      "weekend",
+      "sunday",
+      "saturday",
+      "faster",
+      "express"
+    ]
+  },
+  {
+    "id": "FAQ033",
+    "intent": "return_request",
+    "category": "Returns",
+    "question": "What is your return policy?",
+    "answer": "Most items can be returned within 7 days of delivery if they are unused and in their original packaging with tags. Electronics have a 7-day replacement-only policy for defects.",
+    "keywords": [
+      "return policy",
+      "returns",
+      "policy",
+      "days",
+      "return window"
+    ]
+  },
+  {
+    "id": "FAQ034",
+    "intent": "return_request",
+    "category": "Returns",
+    "question": "How do I return a product?",
+    "answer": "Go to 'My Orders', select the item and tap 'Return'. Choose a reason, and our courier partner will pick the item up within 2-3 business days.",
+    "keywords": [
+      "return",
+      "how",
+      "send back",
+      "pickup",
+      "raise return"
+    ]
+  },
+  {
+    "id": "FAQ035",
+    "intent": "return_request",
+    "category": "Returns",
+    "question": "I received a wrong, damaged or defective item.",
+    "answer": "We're sorry! Raise a return within 7 days of delivery and choose 'Wrong item' or 'Defective item'. We'll arrange a free pickup and send a replacement or refund.",
+    "keywords": [
+      "wrong item",
+      "defective",
+      "damaged",
+      "broken",
+      "not working",
+      "replacement",
+      "wrong colour"
+    ]
+  },
+  {
+    "id": "FAQ036",
+    "intent": "return_request",
+    "category": "Returns",
+    "question": "Can I exchange a product for a different size or colour?",
+    "answer": "Yes. Clothing and footwear can be exchanged within 7 days of delivery, subject to stock availability. Choose 'Exchange' instead of 'Return' in 'My Orders'.",
+    "keywords": [
+      "exchange",
+      "size",
+      "colour",
+      "color",
+      "bigger",
+      "smaller",
+      "fit"
+    ]
+  },
+  {
+    "id": "FAQ037",
+    "intent": "return_request",
+    "category": "Returns",
+    "question": "Which items cannot be returned?",
+    "answer": "Innerwear, personal care products, gift cards and items marked 'Non-returnable' on the product page cannot be returned.",
+    "keywords": [
+      "cannot return",
+      "non returnable",
+      "returnable",
+      "items",
+      "exceptions"
+    ]
+  },
+  {
+    "id": "FAQ038",
+    "intent": "return_request",
+    "category": "Returns",
+    "question": "Is there a return shipping fee?",
+    "answer": "Return pickup is free for damaged, defective or wrong items. A pickup fee of Rs 49 applies to change-of-mind returns.",
+    "keywords": [
+      "return",
+      "shipping fee",
+      "pickup fee",
+      "charge",
+      "cost"
+    ]
+  },
+  {
+    "id": "FAQ039",
+    "intent": "account_issues",
+    "category": "Account",
+    "question": "How do I reset my password?",
+    "answer": "On the login page, tap 'Forgot Password' and enter your registered email or phone number. You'll receive a reset link or OTP that is valid for 15 minutes.",
+    "keywords": [
+      "password",
+      "reset",
+      "forgot",
+      "change password",
+      "reset link"
+    ]
+  },
+  {
+    "id": "FAQ040",
+    "intent": "account_issues",
+    "category": "Account",
+    "question": "I am not receiving the OTP.",
+    "answer": "Please check that your registered mobile number is correct and that you have network coverage. Wait 60 seconds before tapping 'Resend OTP'. You can also choose to receive the OTP by email.",
+    "keywords": [
+      "otp",
+      "not receiving",
+      "verification code",
+      "sms",
+      "resend",
+      "expired"
+    ]
+  },
+  {
+    "id": "FAQ041",
+    "intent": "account_issues",
+    "category": "Account",
+    "question": "How do I update my email address or phone number?",
+    "answer": "Go to 'My Account' > 'Profile' > 'Edit'. You'll need to verify the new email or phone number with an OTP before the change is saved.",
+    "keywords": [
+      "update",
+      "change",
+      "email",
+      "phone number",
+      "mobile",
+      "profile",
+      "details"
+    ]
+  },
+  {
+    "id": "FAQ042",
+    "intent": "account_issues",
+    "category": "Account",
+    "question": "My account is locked or blocked.",
+    "answer": "Accounts are locked for 30 minutes after 5 failed login attempts. If your account is still blocked after that, reset your password or contact support for verification.",
+    "keywords": [
+      "locked",
+      "blocked",
+      "suspended",
+      "disabled",
+      "unlock",
+      "cannot login",
+      "login"
+    ]
+  },
+  {
+    "id": "FAQ043",
+    "intent": "account_issues",
+    "category": "Account",
+    "question": "I think my account has been hacked.",
+    "answer": "Please reset your password immediately and log out of all devices from 'My Account' > 'Security'. Our security team can also temporarily freeze the account if you contact support.",
+    "keywords": [
+      "hacked",
+      "someone else",
+      "unauthorised",
+      "security",
+      "compromised"
+    ]
+  },
+  {
+    "id": "FAQ044",
+    "intent": "account_issues",
+    "category": "Account",
+    "question": "How do I delete or deactivate my account?",
+    "answer": "Go to 'My Account' > 'Settings' > 'Delete Account'. Your account and personal data are permanently deleted after 30 days. Pending orders must be completed first.",
+    "keywords": [
+      "delete",
+      "deactivate",
+      "close",
+      "remove account",
+      "personal information"
+    ]
+  },
+  {
+    "id": "FAQ045",
+    "intent": "account_issues",
+    "category": "Account",
+    "question": "How do I create a new account?",
+    "answer": "Tap 'Sign Up' on the app or website and register with your mobile number or email. You'll receive an OTP to verify your account.",
+    "keywords": [
+      "create",
+      "sign up",
+      "register",
+      "new account",
+      "verify"
+    ]
+  },
+  {
+    "id": "FAQ046",
+    "intent": "general_enquiry",
+    "category": "General",
+    "question": "What are your customer support working hours?",
+    "answer": "This chat assistant is available 24x7. Our human support team is available from 9 AM to 9 PM, all days of the week.",
+    "keywords": [
+      "working hours",
+      "timings",
+      "open",
+      "available",
+      "sunday",
+      "time"
+    ]
+  },
+  {
+    "id": "FAQ047",
+    "intent": "general_enquiry",
+    "category": "General",
+    "question": "How can I contact customer care?",
+    "answer": "You can call our toll-free helpline 1800-123-4567 (9 AM - 9 PM) or email support@shopease.example. You can also type 'talk to an agent' here.",
+    "keywords": [
+      "contact",
+      "customer care",
+      "number",
+      "helpline",
+      "email",
+      "reach",
+      "phone"
+    ]
+  },
+  {
+    "id": "FAQ048",
+    "intent": "general_enquiry",
+    "category": "General",
+    "question": "What are the shipping charges?",
+    "answer": "Delivery is free on orders above Rs 499. A shipping fee of Rs 40 applies to orders below Rs 499. Express Delivery costs an additional Rs 99.",
+    "keywords": [
+      "shipping charges",
+      "delivery charges",
+      "free shipping",
+      "free delivery",
+      "minimum order"
+    ]
+  },
+  {
+    "id": "FAQ049",
+    "intent": "general_enquiry",
+    "category": "General",
+    "question": "Do you ship internationally?",
+    "answer": "Currently we deliver only within India. International shipping is not available yet.",
+    "keywords": [
+      "international",
+      "abroad",
+      "outside india",
+      "other countries",
+      "overseas"
+    ]
+  },
+  {
+    "id": "FAQ050",
+    "intent": "general_enquiry",
+    "category": "General",
+    "question": "How do I apply a coupon code?",
+    "answer": "Enter the coupon code in the 'Apply Coupon' box on the checkout page. If a coupon doesn't work, check its expiry date, minimum order value and applicable products.",
+    "keywords": [
+      "coupon",
+      "promo code",
+      "discount",
+      "apply",
+      "not working",
+      "offers"
+    ]
+  },
+  {
+    "id": "FAQ051",
+    "intent": "general_enquiry",
+    "category": "General",
+    "question": "Do you sell gift cards?",
+    "answer": "Yes, ShopEase gift cards are available from Rs 500 to Rs 10,000 and are valid for one year. You can apply them at checkout.",
+    "keywords": [
+      "gift card",
+      "voucher",
+      "gift",
+      "use gift card"
+    ]
+  },
+  {
+    "id": "FAQ052",
+    "intent": "general_enquiry",
+    "category": "General",
+    "question": "Is my personal data safe with you?",
+    "answer": "Yes. Your data is encrypted and we never sell personal information to third parties. Card details are processed by a PCI-DSS compliant payment gateway and are not stored by us.",
+    "keywords": [
+      "data",
+      "privacy",
+      "safe",
+      "secure",
+      "privacy policy",
+      "personal information"
+    ]
+  },
+  {
+    "id": "FAQ053",
+    "intent": "general_enquiry",
+    "category": "General",
+    "question": "Do you have physical stores?",
+    "answer": "ShopEase is an online-only store, so we don't have physical stores. All orders are placed through our website or mobile app.",
+    "keywords": [
+      "physical store",
+      "shop",
+      "outlet",
+      "offline",
+      "store near me",
+      "located"
+    ]
+  },
+  {
+    "id": "FAQ054",
+    "intent": "general_enquiry",
+    "category": "General",
+    "question": "Do you have a mobile app?",
+    "answer": "Yes, the ShopEase app is available on Android and iOS. App users also get exclusive offers.",
+    "keywords": [
+      "mobile app",
+      "app",
+      "android",
+      "ios",
+      "download"
+    ]
+  },
+  {
+    "id": "FAQ055",
+    "intent": "general_enquiry",
+    "category": "General",
+    "question": "What can this assistant help me with?",
+    "answer": "I can help you track orders, cancel orders, check refunds, raise returns, solve payment and account problems, and answer product and general questions.",
+    "keywords": [
+      "help",
+      "what can you do",
+      "services",
+      "assist",
+      "support"
+    ]
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Wireless Earbuds",
+    "aliases": ["earbuds", "earbud", "wireless earbuds", "bluetooth earbuds", "earphones", "wireless earphones"],
+    "category": "Audio",
+    "price": 1999,
+    "stock": 45,
+    "colours": ["Black", "White"],
+    "warranty": "1 year",
+    "description": "True wireless earbuds with 30 hours of total battery life, touch controls and IPX4 sweat resistance."
+  },
+  {
+    "name": "Smart Watch",
+    "aliases": ["smart watch", "smartwatch", "smart watches", "smartwatches"],
+    "category": "Wearables",
+    "price": 4499,
+    "stock": 18,
+    "colours": ["Black", "Silver", "Rose Gold"],
+    "warranty": "1 year",
+    "description": "1.8-inch AMOLED display, heart-rate and SpO2 tracking, 7-day battery, works with Android and iOS, 5 ATM water resistance."
+  },
+  {
+    "name": "Laptop Backpack",
+    "aliases": ["laptop backpack", "backpack", "backpacks", "laptop bag"],
+    "category": "Bags",
+    "price": 1499,
+    "stock": 60,
+    "colours": ["Grey", "Navy Blue"],
+    "warranty": "6 months",
+    "description": "Water-resistant 30 L backpack with a padded compartment for laptops up to 15.6 inches and a USB charging port."
+  },
+  {
+    "name": "Bluetooth Speaker",
+    "aliases": ["bluetooth speaker", "speaker", "speakers", "portable speaker"],
+    "category": "Audio",
+    "price": 2799,
+    "stock": 0,
+    "colours": ["Black", "Blue"],
+    "warranty": "1 year",
+    "description": "20 W portable speaker with IPX7 waterproofing, 12-hour battery and a built-in microphone for calls."
+  },
+  {
+    "name": "Fitness Band",
+    "aliases": ["fitness band", "fitness tracker", "fitness bands"],
+    "category": "Wearables",
+    "price": 2299,
+    "stock": 25,
+    "colours": ["Black", "Teal"],
+    "warranty": "1 year",
+    "description": "Tracks steps, heart rate and sleep, with a 14-day battery and smartphone notifications."
+  },
+  {
+    "name": "Noise Cancelling Headphones",
+    "aliases": ["noise cancelling headphones", "headphones", "headphone", "anc headphones"],
+    "category": "Audio",
+    "price": 6999,
+    "stock": 9,
+    "colours": ["Black", "Beige"],
+    "warranty": "1 year",
+    "description": "Over-ear headphones with active noise cancellation, 40-hour battery and fast charging."
+  },
+  {
+    "name": "Power Bank",
+    "aliases": ["power bank", "powerbank", "power banks", "portable charger"],
+    "category": "Accessories",
+    "price": 1299,
+    "stock": 80,
+    "colours": ["Black", "White"],
+    "warranty": "6 months",
+    "description": "20000 mAh power bank with 22.5 W fast charging; compatible with Android phones and iPhones."
+  },
+  {
+    "name": "Running Shoes",
+    "aliases": ["running shoes", "shoes", "sports shoes", "sneakers"],
+    "category": "Footwear",
+    "price": 3299,
+    "stock": 32,
+    "colours": ["Black", "Grey", "Red"],
+    "warranty": "3 months",
+    "description": "Lightweight running shoes with a cushioned sole and breathable mesh upper. Sizes UK 6-11."
+  },
+  {
+    "name": "Coffee Maker",
+    "aliases": ["coffee maker", "coffee machine", "coffee makers"],
+    "category": "Home & Kitchen",
+    "price": 3899,
+    "stock": 12,
+    "colours": ["Black"],
+    "warranty": "1 year",
+    "description": "Drip coffee maker that brews up to 6 cups, with a keep-warm plate and an auto shut-off feature."
+  },
+  {
+    "name": "Yoga Mat",
+    "aliases": ["yoga mat", "yoga mats", "exercise mat"],
+    "category": "Fitness",
+    "price": 899,
+    "stock": 40,
+    "colours": ["Purple", "Green", "Blue"],
+    "warranty": "No warranty",
+    "description": "6 mm thick anti-slip yoga mat made of eco-friendly TPE, with a carry strap."
+  },
+  {
+    "name": "Cotton T-Shirt",
+    "aliases": ["cotton t-shirt", "t-shirt", "t shirt", "tshirt", "t-shirts", "tshirts"],
+    "category": "Clothing",
+    "price": 599,
+    "stock": 150,
+    "colours": ["White", "Black", "Navy", "Olive"],
+    "warranty": "No warranty",
+    "description": "100% cotton regular-fit round-neck T-shirt. Sizes S to XXL."
+  }
+]

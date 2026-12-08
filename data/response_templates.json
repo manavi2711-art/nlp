@@ -1,0 +1,103 @@
+{
+  "greeting": [
+    "Hello! Welcome to {store_name} customer support. How can I help you today?",
+    "Hi there! I'm the {store_name} support assistant. I can help with orders, deliveries, refunds, returns, payments, products and your account.",
+    "Hello! What can I help you with today?"
+  ],
+  "goodbye": [
+    "You're welcome! Have a great day.",
+    "Happy to help! Feel free to come back any time.",
+    "Thank you for contacting {store_name} support. Goodbye!"
+  ],
+  "empty_input": [
+    "Please type your question and I'll do my best to help."
+  ],
+  "fallback": [
+    "I'm sorry, I didn't quite understand that. Could you please rephrase your question?",
+    "I'm not sure I can help with that. I can assist with orders, deliveries, refunds, returns, payments, products and account issues.",
+    "Sorry, I couldn't find an answer to that. Could you give me a little more detail?"
+  ],
+  "ask_order_id": {
+    "order_status": "Sure, I can check that for you. Please provide your order ID (for example, ORD1024).",
+    "order_cancellation": "I can help you cancel your order. Could you please share the order ID?",
+    "refund_request": "I'll check your refund for you. Please share your order ID.",
+    "return_request": "I can help you with the return. Please provide the order ID of the item you want to return.",
+    "delivery_issues": "Let me look into the delivery for you. Please share your order ID."
+  },
+  "invalid_order_id": "That doesn't look like an order ID. Order IDs look like ORD1024, and you can find yours in the order confirmation email or under 'My Orders'.",
+  "order_not_found": "I couldn't find any order with the ID {order_id}. Please check the ID and try again.",
+  "slot_give_up": "I wasn't able to get a valid order ID. You can find it in your confirmation email or under 'My Orders'. Is there anything else I can help you with?",
+  "offer_order_check": "If you share your order ID, I can check this for your specific order.",
+  "using_previous_order": "(Using your order {order_id} from earlier in our chat.)",
+  "confirm_order": {
+    "order_cancellation": "Just to confirm: do you want to cancel order **{order_id}** ({product})? Please reply *yes* or *no*.",
+    "return_request": "Just to confirm: do you want to return order **{order_id}** ({product})? Please reply *yes* or *no*."
+  },
+  "confirm_reask": "Please reply *yes* to continue with order **{order_id}**, or *no* to use a different order.",
+  "confirm_declined": "No problem. Please share the order ID you'd like me to use.",
+  "confirm_give_up": "Okay, I haven't made any changes to your order. Is there anything else I can help you with?",
+  "product_choice": "Which product would you like to know about? We currently sell: {product_list}.",
+  "sentiment_prefix": {
+    "negative": [
+      "I'm really sorry for the trouble you've faced.",
+      "I understand how frustrating this must be, and I apologise.",
+      "Sorry to hear about this experience. Let me help you sort it out."
+    ],
+    "positive": [
+      "Thank you for your kind words!",
+      "That's great to hear!",
+      "Thanks for the positive feedback!"
+    ]
+  },
+  "negative_suffix": "If you'd prefer, type 'talk to an agent' and I'll connect you with a human executive.",
+  "escalation": "I've created support ticket **{ticket_id}** and passed your issue to a human agent. They will contact you within 24 hours. You can also call {support_phone} (9 AM - 9 PM).",
+  "auto_escalation": "I'm sorry I haven't been able to resolve this for you. I've escalated our conversation to a human agent. Your ticket ID is **{ticket_id}**.",
+  "entity_notes": {
+    "EMAIL": "I've noted your email address **{value}**. For security, we'll only send account-related links to your registered email.",
+    "MONEY": "I've noted the amount of **{value}** for reference.",
+    "DATE": "I've noted the date you mentioned (**{value}**).",
+    "PHONE": "I've noted the phone number **{value}**."
+  },
+  "product_details": "Here are the details for **{name}**:\n- Price: {price}\n- Availability: {availability}\n- Colours: {colours}\n- Warranty: {warranty}\n- About: {description}",
+  "orders": {
+    "order_status": {
+      "Processing": "Your order **{order_id}** ({product}) is being processed and will be shipped soon. Expected delivery: **{expected_delivery}**.",
+      "Shipped": "Your order **{order_id}** ({product}) has been shipped with {courier} (tracking ID {tracking_id}). Expected delivery: **{expected_delivery}**.",
+      "Delayed": "Your order **{order_id}** ({product}) is in transit with {courier}, but it is running behind schedule. The revised delivery date is **{expected_delivery}**.",
+      "Out for Delivery": "Good news! Your order **{order_id}** ({product}) is out for delivery and should reach you today.",
+      "Delivered": "Your order **{order_id}** ({product}) was delivered on **{delivered_date}**.",
+      "Cancelled": "Your order **{order_id}** ({product}) has been cancelled. Refund status: **{refund_status}**.",
+      "Return Requested": "A return has been requested for order **{order_id}** ({product}). Our courier will pick it up within 2-3 business days.",
+      "Returned": "Your order **{order_id}** ({product}) has been returned. Refund status: **{refund_status}**."
+    },
+    "order_cancellation": {
+      "cancelled_now": "Done! Your order **{order_id}** ({product}) has been cancelled. A refund of **{amount}** will be credited to your original payment method within 5-7 business days.",
+      "already_shipped": "Your order **{order_id}** has already left our warehouse (status: {status}), so it can no longer be cancelled. You can refuse the delivery, or raise a return once it arrives.",
+      "already_delivered": "Order **{order_id}** was delivered on {delivered_date}, so it can't be cancelled. You can raise a return request instead.",
+      "already_cancelled": "Order **{order_id}** is already cancelled. Refund status: **{refund_status}**.",
+      "already_returned": "Order **{order_id}** has already been returned, so there is nothing to cancel."
+    },
+    "refund_request": {
+      "refund_initiated": "The refund of **{refund_amount}** for order **{order_id}** was initiated on {refund_date} and should reach your original payment method by **{refund_expected_by}**.",
+      "refund_completed": "The refund of **{refund_amount}** for order **{order_id}** was completed on **{refund_date}**. It can take 1-2 days to appear in your bank statement.",
+      "no_refund_delivered": "No refund has been initiated for order **{order_id}** ({product}) yet. Refunds are issued after a return is picked up. If you want to return the item, just say 'I want to return my order'.",
+      "no_refund_active": "Order **{order_id}** is currently '{status}', so no refund applies yet. If you cancel the order before it ships, the full amount of {amount} will be refunded."
+    },
+    "return_request": {
+      "return_created": "Your return request for order **{order_id}** ({product}) has been registered. Return reference: **{return_id}**. Our courier will pick up the item within 2-3 business days, and your refund of {amount} will be processed after a quality check.",
+      "return_window_closed": "Sorry, order **{order_id}** is outside the 7-day return window, which ended on {return_window_ends}. If the item is defective, it may still be covered under the manufacturer's warranty.",
+      "return_already_requested": "A return for order **{order_id}** has already been requested. Our courier will pick it up within 2-3 business days.",
+      "already_returned": "Order **{order_id}** has already been returned. Refund status: **{refund_status}**.",
+      "not_delivered": "Order **{order_id}** hasn't been delivered yet (status: {status}). You can raise a return once it is delivered.",
+      "cancelled": "Order **{order_id}** was cancelled, so there's nothing to return. Refund status: **{refund_status}**."
+    },
+    "delivery_issues": {
+      "not_shipped": "Order **{order_id}** ({product}) is still being processed and hasn't shipped yet. Expected delivery: **{expected_delivery}**.",
+      "in_transit": "Order **{order_id}** ({product}) is currently '{status}' with {courier} (tracking ID {tracking_id}) and is expected by **{expected_delivery}**.",
+      "delayed": "Order **{order_id}** ({product}) is delayed in transit with {courier}. The revised delivery date is **{expected_delivery}**. I've flagged this with the courier under ticket **{ticket_id}**.",
+      "delivered_not_received": "Our records show order **{order_id}** was delivered on {delivered_date}. Since you haven't received it, I've raised an investigation with the courier under ticket **{ticket_id}**. You'll hear from us within 48 hours.",
+      "cancelled": "Order **{order_id}** was cancelled, so it won't be delivered. Refund status: **{refund_status}**.",
+      "returned": "Order **{order_id}** has been returned to us. Refund status: **{refund_status}**."
+    }
+  }
+}

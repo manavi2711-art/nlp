@@ -1,0 +1,276 @@
+{
+  "generated_at": "2026-12-08T21:15:39",
+  "intent": {
+    "task": "intent",
+    "dataset": "data/intents.csv",
+    "n_samples": 799,
+    "n_train": 639,
+    "n_test": 160,
+    "class_distribution": {
+      "general_enquiry": 80,
+      "order_status": 73,
+      "product_information": 71,
+      "order_cancellation": 70,
+      "refund_request": 70,
+      "payment_issues": 70,
+      "delivery_issues": 70,
+      "return_request": 70,
+      "account_issues": 70,
+      "greeting": 55,
+      "goodbye": 50,
+      "human_agent": 50
+    },
+    "algorithms": {
+      "logistic_regression": {
+        "name": "Logistic Regression",
+        "cv_f1_macro_mean": 0.8827,
+        "cv_f1_macro_std": 0.0275,
+        "test_accuracy": 0.875,
+        "test_precision_macro": 0.8861,
+        "test_recall_macro": 0.8732,
+        "test_f1_macro": 0.8749
+      },
+      "naive_bayes": {
+        "name": "Multinomial Naive Bayes",
+        "cv_f1_macro_mean": 0.8542,
+        "cv_f1_macro_std": 0.0362,
+        "test_accuracy": 0.8313,
+        "test_precision_macro": 0.847,
+        "test_recall_macro": 0.8306,
+        "test_f1_macro": 0.8332
+      }
+    },
+    "selected_algorithm": "logistic_regression",
+    "classification_report": {
+      "account_issues": {
+        "precision": 1.0,
+        "recall": 0.9285714285714286,
+        "f1-score": 0.9629629629629629,
+        "support": 14.0
+      },
+      "delivery_issues": {
+        "precision": 0.6875,
+        "recall": 0.7857142857142857,
+        "f1-score": 0.7333333333333333,
+        "support": 14.0
+      },
+      "general_enquiry": {
+        "precision": 0.6842105263157895,
+        "recall": 0.8125,
+        "f1-score": 0.7428571428571429,
+        "support": 16.0
+      },
+      "goodbye": {
+        "precision": 0.875,
+        "recall": 0.7,
+        "f1-score": 0.7777777777777778,
+        "support": 10.0
+      },
+      "greeting": {
+        "precision": 0.8888888888888888,
+        "recall": 0.7272727272727273,
+        "f1-score": 0.8,
+        "support": 11.0
+      },
+      "human_agent": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "order_cancellation": {
+        "precision": 1.0,
+        "recall": 0.9285714285714286,
+        "f1-score": 0.9629629629629629,
+        "support": 14.0
+      },
+      "order_status": {
+        "precision": 0.9090909090909091,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7692307692307693,
+        "support": 15.0
+      },
+      "payment_issues": {
+        "precision": 0.9333333333333333,
+        "recall": 1.0,
+        "f1-score": 0.9655172413793104,
+        "support": 14.0
+      },
+      "product_information": {
+        "precision": 0.8125,
+        "recall": 0.9285714285714286,
+        "f1-score": 0.8666666666666667,
+        "support": 14.0
+      },
+      "refund_request": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 14.0
+      },
+      "return_request": {
+        "precision": 0.9333333333333333,
+        "recall": 1.0,
+        "f1-score": 0.9655172413793104,
+        "support": 14.0
+      },
+      "accuracy": 0.875,
+      "macro avg": {
+        "precision": 0.886078991671097,
+        "recall": 0.8731556637806638,
+        "f1-score": 0.8749339209109324,
+        "support": 160.0
+      },
+      "weighted avg": {
+        "precision": 0.8833484516214778,
+        "recall": 0.875,
+        "f1-score": 0.8745200552959174,
+        "support": 160.0
+      }
+    },
+    "confusion_matrix_image": "reports/intent_confusion_matrix.png",
+    "threshold_analysis": [
+      {
+        "threshold": 0.2,
+        "in_domain_answered": 0.9688,
+        "accuracy_when_answered": 0.9032,
+        "in_domain_correct_and_answered": 0.875,
+        "out_of_scope_rejected": 0.1667
+      },
+      {
+        "threshold": 0.25,
+        "in_domain_answered": 0.9625,
+        "accuracy_when_answered": 0.9091,
+        "in_domain_correct_and_answered": 0.875,
+        "out_of_scope_rejected": 0.1667
+      },
+      {
+        "threshold": 0.3,
+        "in_domain_answered": 0.9313,
+        "accuracy_when_answered": 0.9128,
+        "in_domain_correct_and_answered": 0.85,
+        "out_of_scope_rejected": 0.2333
+      },
+      {
+        "threshold": 0.35,
+        "in_domain_answered": 0.9,
+        "accuracy_when_answered": 0.9167,
+        "in_domain_correct_and_answered": 0.825,
+        "out_of_scope_rejected": 0.3
+      },
+      {
+        "threshold": 0.4,
+        "in_domain_answered": 0.8688,
+        "accuracy_when_answered": 0.9137,
+        "in_domain_correct_and_answered": 0.7937,
+        "out_of_scope_rejected": 0.3333
+      },
+      {
+        "threshold": 0.45,
+        "in_domain_answered": 0.8313,
+        "accuracy_when_answered": 0.9323,
+        "in_domain_correct_and_answered": 0.775,
+        "out_of_scope_rejected": 0.4
+      },
+      {
+        "threshold": 0.5,
+        "in_domain_answered": 0.8125,
+        "accuracy_when_answered": 0.9308,
+        "in_domain_correct_and_answered": 0.7562,
+        "out_of_scope_rejected": 0.4
+      },
+      {
+        "threshold": 0.55,
+        "in_domain_answered": 0.7438,
+        "accuracy_when_answered": 0.9412,
+        "in_domain_correct_and_answered": 0.7,
+        "out_of_scope_rejected": 0.4667
+      },
+      {
+        "threshold": 0.6,
+        "in_domain_answered": 0.6813,
+        "accuracy_when_answered": 0.9541,
+        "in_domain_correct_and_answered": 0.65,
+        "out_of_scope_rejected": 0.5
+      }
+    ],
+    "configured_threshold": 0.4,
+    "end_to_end_out_of_scope": {
+      "n_queries": 30,
+      "fallback_rate": 0.8667,
+      "actions": {
+        "fallback": 26,
+        "ask_product": 2,
+        "greeting": 1,
+        "ask_order_id": 1
+      }
+    }
+  },
+  "sentiment": {
+    "task": "sentiment",
+    "dataset": "data/sentiment.csv",
+    "n_samples": 400,
+    "n_train": 320,
+    "n_test": 80,
+    "class_distribution": {
+      "neutral": 150,
+      "positive": 125,
+      "negative": 125
+    },
+    "algorithms": {
+      "logistic_regression": {
+        "name": "Logistic Regression",
+        "cv_f1_macro_mean": 0.8554,
+        "cv_f1_macro_std": 0.0317,
+        "test_accuracy": 0.8125,
+        "test_precision_macro": 0.8139,
+        "test_recall_macro": 0.8067,
+        "test_f1_macro": 0.8081
+      },
+      "naive_bayes": {
+        "name": "Multinomial Naive Bayes",
+        "cv_f1_macro_mean": 0.8287,
+        "cv_f1_macro_std": 0.0392,
+        "test_accuracy": 0.825,
+        "test_precision_macro": 0.8409,
+        "test_recall_macro": 0.82,
+        "test_f1_macro": 0.8259
+      }
+    },
+    "selected_algorithm": "logistic_regression",
+    "classification_report": {
+      "negative": {
+        "precision": 0.7727272727272727,
+        "recall": 0.68,
+        "f1-score": 0.723404255319149,
+        "support": 25.0
+      },
+      "neutral": {
+        "precision": 0.7941176470588235,
+        "recall": 0.9,
+        "f1-score": 0.84375,
+        "support": 30.0
+      },
+      "positive": {
+        "precision": 0.875,
+        "recall": 0.84,
+        "f1-score": 0.8571428571428571,
+        "support": 25.0
+      },
+      "accuracy": 0.8125,
+      "macro avg": {
+        "precision": 0.8139483065953654,
+        "recall": 0.8066666666666666,
+        "f1-score": 0.8080990374873354,
+        "support": 80.0
+      },
+      "weighted avg": {
+        "precision": 0.8127088903743316,
+        "recall": 0.8125,
+        "f1-score": 0.810327222644377,
+        "support": 80.0
+      }
+    },
+    "confusion_matrix_image": "reports/sentiment_confusion_matrix.png"
+  }
+}

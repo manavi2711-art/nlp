@@ -1,0 +1,800 @@
+text,intent
+Where is my order?,order_status
+What is the status of my order?,order_status
+Can you track my order for me?,order_status
+I want to know where my package is,order_status
+Has my order been shipped yet?,order_status
+When will my order arrive?,order_status
+Track order ORD1024,order_status
+Can you check the status of order ORD1056?,order_status
+"My order number is ORD2045, where is it now?",order_status
+How do I track my parcel?,order_status
+When can I expect my delivery?,order_status
+Is my order out for delivery?,order_status
+Give me an update on my recent purchase,order_status
+"I placed an order yesterday, what is its status?",order_status
+What's the expected delivery date for my order?,order_status
+Has my package been dispatched?,order_status
+order status pls,order_status
+where is my parcel,order_status
+Can I get the tracking details of my shipment?,order_status
+Please share the tracking number for my order,order_status
+I need an update on my order,order_status
+How far is my delivery?,order_status
+Is my order on the way?,order_status
+When will my shipment reach me?,order_status
+Check my order status,order_status
+What is happening with my order?,order_status
+"I ordered a smartwatch last week, has it shipped?",order_status
+tell me the current status of my purchase,order_status
+Has the courier picked up my order?,order_status
+Kindly let me know the delivery status of my order,order_status
+how many days for my order to arrive,order_status
+I want to track my shipment,order_status
+wheres my stuff,order_status
+Is my order confirmed?,order_status
+"My order shows processing, when will it ship?",order_status
+What is the ETA of my package?,order_status
+Could you tell me when my order will be delivered?,order_status
+I'd like to know the location of my parcel,order_status
+Can you see if my order has left the warehouse?,order_status
+Has my order been packed?,order_status
+Please check order ORD1003,order_status
+track my package,order_status
+Any update on my order?,order_status
+Where can I find my order ID?,order_status
+What stage is my order in right now?,order_status
+status of my recent order,order_status
+How long does delivery usually take?,order_status
+What does out for delivery mean?,order_status
+I want to cancel my order,order_cancellation
+Please cancel my order,order_cancellation
+How can I cancel my order?,order_cancellation
+Cancel order ORD1024,order_cancellation
+I need to cancel the order I placed today,order_cancellation
+Can I cancel my order after placing it?,order_cancellation
+"I changed my mind and don't want the product anymore, cancel it",order_cancellation
+cancel my purchase please,order_cancellation
+How do I cancel an order on your website?,order_cancellation
+"I ordered the wrong item by mistake, please cancel it",order_cancellation
+Is it possible to cancel my order now?,order_cancellation
+I would like to cancel order ORD1002,order_cancellation
+Stop my order from being shipped,order_cancellation
+I don't need this order anymore,order_cancellation
+Can I cancel only one item from my order?,order_cancellation
+Please stop the delivery and cancel the order,order_cancellation
+what is the procedure to cancel an order,order_cancellation
+"I placed a duplicate order, cancel one of them",order_cancellation
+Can I still cancel my order if it is already shipped?,order_cancellation
+Is there any cancellation charge?,order_cancellation
+I want to withdraw my order,order_cancellation
+Kindly cancel my order as I found a better price elsewhere,order_cancellation
+How long do I have to cancel an order?,order_cancellation
+"I ordered by mistake, need to cancel",order_cancellation
+Cancel my last order immediately,order_cancellation
+I want to call off my order,order_cancellation
+Where is the cancel button for my order?,order_cancellation
+Can you help me cancel my order?,order_cancellation
+Please cancel the order I made this morning,order_cancellation
+"I no longer want the headphones I ordered, cancel please",order_cancellation
+I need my order cancelled before it ships,order_cancellation
+Revoke my order,order_cancellation
+Can I cancel a cash on delivery order?,order_cancellation
+how to cancel order,order_cancellation
+my order should be cancelled,order_cancellation
+"I accidentally placed an order twice, please cancel one",order_cancellation
+Is it too late to cancel my order?,order_cancellation
+The delivery date is too far so I want to cancel the order,order_cancellation
+Cancel the order and refund my money,order_cancellation
+Can I cancel my order and place a new one?,order_cancellation
+"I don't want to receive this order, please cancel",order_cancellation
+Cancellation request for my order,order_cancellation
+Please process my cancellation,order_cancellation
+Why can't I cancel my order?,order_cancellation
+cancel it please,order_cancellation
+I want a refund,refund_request
+When will I get my refund?,refund_request
+What is the status of my refund?,refund_request
+My refund has not been credited yet,refund_request
+I returned the product but haven't received my money,refund_request
+How long does a refund take?,refund_request
+Please refund my money,refund_request
+I want my money back,refund_request
+Refund for order ORD1007,refund_request
+It has been ten days and still no refund,refund_request
+When will the refund reach my bank account?,refund_request
+How will I get my refund for a cash on delivery order?,refund_request
+"I cancelled my order, when will I be refunded?",refund_request
+Can I get a refund instead of a replacement?,refund_request
+Has my refund been processed?,refund_request
+Where is my refund?,refund_request
+I need a refund for the damaged product,refund_request
+The refund amount is less than what I paid,refund_request
+Refund status for my cancelled order,refund_request
+My refund was approved but not received,refund_request
+Can you initiate a refund for me?,refund_request
+I want a full refund,refund_request
+refund pls,refund_request
+Can the refund be credited to my wallet?,refund_request
+I haven't got my money back yet,refund_request
+How do I request a refund?,refund_request
+Is the shipping fee refunded too?,refund_request
+The seller promised a refund but nothing happened,refund_request
+Refund not received even after a week,refund_request
+Please process my refund quickly,refund_request
+I want to claim a refund for my order,refund_request
+Check if my refund is initiated,refund_request
+Will I get the refund to my credit card?,refund_request
+Return pickup done but refund pending,refund_request
+I need my refund urgently,refund_request
+My refund is delayed,refund_request
+Why is my refund taking so long?,refund_request
+What is the refund timeline for UPI payments?,refund_request
+Refund to original payment method please,refund_request
+I was promised a refund in 5 days and it's been 2 weeks,refund_request
+Can I get my refund in cash?,refund_request
+Get my money back for the order I cancelled,refund_request
+How much refund will I get?,refund_request
+the refund for ORD1005 is still pending,refund_request
+Is my refund on the way?,refund_request
+My payment failed,payment_issues
+Payment failed but money was deducted from my account,payment_issues
+I was charged twice for the same order,payment_issues
+My card was declined,payment_issues
+What payment methods do you accept?,payment_issues
+Is cash on delivery available?,payment_issues
+UPI payment is not going through,payment_issues
+Money got debited but order not placed,payment_issues
+Can I pay using EMI?,payment_issues
+I am unable to make a payment,payment_issues
+The payment page is not loading,payment_issues
+My net banking transaction failed,payment_issues
+Do you accept credit cards?,payment_issues
+Why was my payment declined?,payment_issues
+I paid Rs 2500 but the order shows payment pending,payment_issues
+Double payment deducted for one order,payment_issues
+Can I pay with PayPal?,payment_issues
+How do I pay using UPI?,payment_issues
+The transaction timed out during payment,payment_issues
+Amount deducted twice from my card,payment_issues
+Is it safe to pay with my card on your website?,payment_issues
+I want to change my payment method,payment_issues
+My wallet balance was not applied at checkout,payment_issues
+Payment successful but order status shows failed,payment_issues
+There is an extra charge on my bill,payment_issues
+I got charged more than the product price,payment_issues
+Can I pay part with wallet and rest with card?,payment_issues
+Do you offer no cost EMI?,payment_issues
+payment not working,payment_issues
+Bank OTP for the payment is not coming,payment_issues
+My debit card is not accepted,payment_issues
+Why is there a convenience fee on my payment?,payment_issues
+How long does it take for a failed payment to be reversed?,payment_issues
+I was charged but did not receive an order confirmation,payment_issues
+Can I pay cash when the product is delivered?,payment_issues
+Gift card payment is failing,payment_issues
+Unauthorized transaction on my card from your site,payment_issues
+My payment is stuck in processing,payment_issues
+The checkout keeps showing an error when I pay,payment_issues
+Does your site support Google Pay?,payment_issues
+I paid 499 rupees extra by mistake,payment_issues
+Payment gateway error,payment_issues
+How can I pay for my order?,payment_issues
+Rs 1299 was debited from my account but I got no order,payment_issues
+My transaction failed three times,payment_issues
+Tell me about the wireless earbuds,product_information
+What is the price of the smart watch?,product_information
+Is the laptop backpack in stock?,product_information
+Does this phone come with a charger?,product_information
+What are the specifications of the bluetooth speaker?,product_information
+Do you have this shirt in a large size?,product_information
+What colours are available for the running shoes?,product_information
+Is there a warranty on the smart watch?,product_information
+How long does the battery of the earbuds last?,product_information
+Is this product original?,product_information
+Can you give me details about the fitness band?,product_information
+When will the out of stock item be available again?,product_information
+Is the speaker waterproof?,product_information
+What is the material of the backpack?,product_information
+Does the smartwatch support android phones?,product_information
+Compare the two models of headphones,product_information
+What is the screen size of the tablet?,product_information
+Is the power bank compatible with iPhone?,product_information
+Does the product come with installation?,product_information
+How much does the coffee maker cost?,product_information
+Are these shoes good for running?,product_information
+What is included in the box?,product_information
+Tell me the features of the noise cancelling headphones,product_information
+product details please,product_information
+Is the yoga mat non slip?,product_information
+What is the capacity of the power bank?,product_information
+Is the earbuds model available in black?,product_information
+Do you sell refurbished products?,product_information
+How heavy is the laptop backpack?,product_information
+Can you recommend a good smartwatch under 5000?,product_information
+What sizes are available for this t-shirt?,product_information
+Does the speaker have a mic?,product_information
+Is the smart watch water resistant?,product_information
+Which is the best selling product?,product_information
+What is the warranty period for electronics?,product_information
+What are the dimensions of the backpack?,product_information
+I want to know more about the coffee maker,product_information
+Does the fitness band track sleep?,product_information
+Do you have any new arrivals?,product_information
+Is the product available in stock right now?,product_information
+How do I use the smart watch?,product_information
+Can you share the user manual for the speaker?,product_information
+What brand is the power bank?,product_information
+Is the cotton t-shirt available in white?,product_information
+How much is the yoga mat?,product_information
+Are your products genuine?,product_information
+My order is delayed,delivery_issues
+My package was marked delivered but I didn't receive it,delivery_issues
+The delivery is late,delivery_issues
+I have not received my order yet even though the date has passed,delivery_issues
+The delivery boy did not come,delivery_issues
+"I missed my delivery, can it be rescheduled?",delivery_issues
+Can I change my delivery address?,delivery_issues
+The package arrived damaged,delivery_issues
+My parcel was delivered to the wrong address,delivery_issues
+The courier person was rude,delivery_issues
+Delivery agent asked for extra money,delivery_issues
+My order is stuck in transit for a week,delivery_issues
+Why is my delivery taking so long?,delivery_issues
+The tracking shows delivered but nothing came,delivery_issues
+I received an empty box,delivery_issues
+Only part of my order was delivered,delivery_issues
+Do you deliver to my pincode?,delivery_issues
+Delivery was attempted but I was at home,delivery_issues
+My order has been out for delivery for three days,delivery_issues
+Can I get my order delivered faster?,delivery_issues
+I want to change the delivery date,delivery_issues
+The delivery partner never called me,delivery_issues
+My delivery is delayed again and again,delivery_issues
+Package left at the wrong door,delivery_issues
+The box was torn and the seal was broken,delivery_issues
+Expected delivery date has passed,delivery_issues
+Can someone else receive my delivery?,delivery_issues
+Why was my delivery rescheduled?,delivery_issues
+"I am travelling, can you hold my delivery?",delivery_issues
+Delivery not received,delivery_issues
+late delivery complaint,delivery_issues
+Courier says address not found,delivery_issues
+My order was returned to the seller without delivery,delivery_issues
+Do you deliver on weekends?,delivery_issues
+I want same day delivery,delivery_issues
+My parcel is lost,delivery_issues
+I got someone else's package,delivery_issues
+Delivery executive marked it as customer unavailable but I was available,delivery_issues
+How do I update my delivery instructions?,delivery_issues
+Order not delivered on promised date,delivery_issues
+It's been 10 days and my order still hasn't arrived,delivery_issues
+"Wrong delivery address entered, please update",delivery_issues
+Can I pick up my order from the courier office?,delivery_issues
+My order hasn't arrived yet,delivery_issues
+The courier keeps postponing my delivery,delivery_issues
+I want to return my order,return_request
+How do I return a product?,return_request
+What is your return policy?,return_request
+I received a wrong item,return_request
+The product I received is defective,return_request
+Can I exchange this for a different size?,return_request
+I want to return the shoes because they don't fit,return_request
+Return order ORD1008,return_request
+"The product is not as described, I want to return it",return_request
+How many days do I have to return an item?,return_request
+I received a damaged product and want a replacement,return_request
+Can I return a product without the original packaging?,return_request
+Please arrange a pickup for my return,return_request
+I want to replace my broken earbuds,return_request
+"The colour is different from the picture, I want to return it",return_request
+Is this item returnable?,return_request
+How do I exchange a product?,return_request
+I want to return one item from my order,return_request
+My return pickup has not happened yet,return_request
+Can I return a product bought on sale?,return_request
+"The size is too small, can I exchange it?",return_request
+The product stopped working after two days,return_request
+I want to send this back,return_request
+How do I print the return label?,return_request
+Can I return an opened item?,return_request
+Return window for electronics,return_request
+"I got a used product, want to return",return_request
+"Missing parts in the box, want a replacement",return_request
+The quality is poor and I want to return it,return_request
+return request for my last order,return_request
+Can I drop off the return at a store?,return_request
+"My return request was rejected, why?",return_request
+How long does a return pickup take?,return_request
+I want to exchange the shirt for a bigger size,return_request
+"Received a fake product, want to return it",return_request
+Which items cannot be returned?,return_request
+I want a replacement for the defective charger,return_request
+"The watch strap broke on the first day, replace it",return_request
+"I don't like the product, can I return it?",return_request
+Is there any return shipping fee?,return_request
+Raise a return for my order,return_request
+Help me return this item,return_request
+"Product is damaged inside the box, need exchange",return_request
+I received the wrong colour,return_request
+How do I return a gift?,return_request
+I forgot my password,account_issues
+How do I reset my password?,account_issues
+I can't log into my account,account_issues
+I am not receiving the OTP,account_issues
+My account is locked,account_issues
+How do I change my email address?,account_issues
+I want to update my phone number,account_issues
+How do I delete my account?,account_issues
+How do I create a new account?,account_issues
+My account has been hacked,account_issues
+Login page shows invalid credentials,account_issues
+I didn't get the verification email,account_issues
+How do I change my password?,account_issues
+Someone else is using my account,account_issues
+I want to change my username,account_issues
+My account got blocked for no reason,account_issues
+How do I update my profile details?,account_issues
+OTP not received on my mobile for login,account_issues
+I can't sign in with Google,account_issues
+Unable to access my account,account_issues
+Please unlock my account,account_issues
+How can I add a new address to my account?,account_issues
+I want to deactivate my account,account_issues
+I have two accounts and want to merge them,account_issues
+My registered email is wrong,account_issues
+Reset password link is not working,account_issues
+The app logs me out again and again,account_issues
+How do I verify my account?,account_issues
+I changed my number and can't log in now,account_issues
+Where can I see my saved addresses?,account_issues
+How do I unsubscribe from promotional emails?,account_issues
+My wallet balance disappeared from my account,account_issues
+Account suspended message appears when I login,account_issues
+I want to update my email id to rahul@example.com,account_issues
+Login problem,account_issues
+forgot password help,account_issues
+Can't login with my email,account_issues
+Change my registered mobile number please,account_issues
+The OTP expired before I could enter it,account_issues
+My account shows someone else's name,account_issues
+How to enable two step verification?,account_issues
+I signed up but never got a confirmation email,account_issues
+Why was my account disabled?,account_issues
+I can't update my profile picture,account_issues
+"My password reset email never arrived, my email is priya.s@example.com",account_issues
+What are your customer care working hours?,general_enquiry
+How can I contact customer support?,general_enquiry
+Do you ship internationally?,general_enquiry
+What are the shipping charges?,general_enquiry
+How do I apply a coupon code?,general_enquiry
+Do you sell gift cards?,general_enquiry
+Do you have a physical store?,general_enquiry
+Is my personal data safe with you?,general_enquiry
+Are there any offers today?,general_enquiry
+What is your customer care number?,general_enquiry
+Do you have a mobile app?,general_enquiry
+How do I become a seller on your platform?,general_enquiry
+Do you offer free shipping?,general_enquiry
+What is the minimum order value for free delivery?,general_enquiry
+Where is your company located?,general_enquiry
+How does the loyalty program work?,general_enquiry
+Do you have student discounts?,general_enquiry
+Can I get a GST invoice?,general_enquiry
+How do I give feedback about your service?,general_enquiry
+What is your privacy policy?,general_enquiry
+Are you open on Sundays?,general_enquiry
+How do I subscribe to your newsletter?,general_enquiry
+Do you offer bulk orders for companies?,general_enquiry
+Is there a membership plan?,general_enquiry
+Tell me about your company,general_enquiry
+What services do you provide?,general_enquiry
+Which cities do you operate in?,general_enquiry
+Do you have any festive sale coming up?,general_enquiry
+How do I refer a friend?,general_enquiry
+What is your email address for support?,general_enquiry
+Can I place an order over the phone?,general_enquiry
+How do I use my gift card?,general_enquiry
+Where can I find the terms and conditions?,general_enquiry
+Are you hiring? I want to apply for a job,general_enquiry
+How do I write a product review?,general_enquiry
+Do you have a price match policy?,general_enquiry
+Do you have a wishlist feature?,general_enquiry
+I have a general question about your store,general_enquiry
+How do I know about upcoming sales?,general_enquiry
+Is there a customer care helpline?,general_enquiry
+What is the best way to reach you?,general_enquiry
+Do you provide gift wrapping?,general_enquiry
+What languages is support available in?,general_enquiry
+Why is my coupon code not working?,general_enquiry
+What can you help me with?,general_enquiry
+Hi,greeting
+Hello,greeting
+Hey,greeting
+Hi there,greeting
+Hello there,greeting
+Good morning,greeting
+Good afternoon,greeting
+Good evening,greeting
+"Hey, is anyone there?",greeting
+Namaste,greeting
+Hii,greeting
+Hello bot,greeting
+"Hey there, I need some help",greeting
+"Hi, can you help me?",greeting
+"Hello, I have a question",greeting
+Greetings,greeting
+Yo,greeting
+Hey buddy,greeting
+Hi team,greeting
+"Hello, anyone available?",greeting
+Good day,greeting
+Howdy,greeting
+Hiya,greeting
+Hello customer support,greeting
+Hi I need assistance,greeting
+Hey hello,greeting
+Morning,greeting
+Hello how are you?,greeting
+"Hi, how are you doing?",greeting
+Is this customer support?,greeting
+Hellooo,greeting
+Hey support team,greeting
+Hi assistant,greeting
+Hello good morning,greeting
+What's up,greeting
+Bye,goodbye
+Goodbye,goodbye
+Thank you,goodbye
+Thanks,goodbye
+Thanks a lot,goodbye
+Thank you so much for your help,goodbye
+"That's all, thanks",goodbye
+See you,goodbye
+Bye bye,goodbye
+Have a nice day,goodbye
+Thanks for the help,goodbye
+Ok thanks bye,goodbye
+"Great, thank you",goodbye
+"That solved my problem, thanks",goodbye
+No more questions,goodbye
+I'm done,goodbye
+"Thanks, that's all I needed",goodbye
+Catch you later,goodbye
+Good night,goodbye
+Talk to you later,goodbye
+"Thank you, goodbye",goodbye
+Thanks for your support,goodbye
+Okay bye,goodbye
+Thx,goodbye
+Appreciate your help,goodbye
+"Nothing else, thank you",goodbye
+"You've been very helpful, bye",goodbye
+Cheers,goodbye
+Take care,goodbye
+That will be all,goodbye
+I want to talk to a human,human_agent
+Connect me to a customer care executive,human_agent
+Can I speak to a real person?,human_agent
+Transfer me to an agent,human_agent
+I need to talk to someone,human_agent
+Get me a human agent,human_agent
+Let me speak to your manager,human_agent
+I don't want to talk to a bot,human_agent
+Call me back please,human_agent
+Escalate my issue,human_agent
+Raise a complaint ticket,human_agent
+I want to raise a complaint,human_agent
+Live chat with an agent,human_agent
+Please connect me to support staff,human_agent
+"You are not helping, give me a human",human_agent
+Human please,human_agent
+agent,human_agent
+talk to agent,human_agent
+I need a supervisor,human_agent
+Can a representative contact me?,human_agent
+Speak with customer support executive,human_agent
+Put me through to a person,human_agent
+I want to file a formal complaint,human_agent
+"Your bot is useless, connect me to someone",human_agent
+Please escalate this to a senior,human_agent
+Can someone call me regarding my issue?,human_agent
+Real human needed,human_agent
+Talk to customer care,human_agent
+Get me an executive,human_agent
+I want to talk to an agent,human_agent
+Can you tell me where my order is right now?,order_status
+I want the status of order ORD1010,order_status
+Is my order shipped or still processing?,order_status
+Where is my smart watch order?,order_status
+When is my package going to be delivered?,order_status
+I want to check the progress of my order,order_status
+Tracking update for my order please,order_status
+Has my order left your warehouse yet?,order_status
+Can I know my delivery date?,order_status
+Please tell me where my order has reached,order_status
+"my order status is not updating, where is it",order_status
+Show me the status of my last order,order_status
+When will I receive my order?,order_status
+Is my parcel shipped?,order_status
+What is the tracking ID for my order?,order_status
+Order ORD1004 status,order_status
+How can I check where my order is?,order_status
+I want to know when my order will reach me,order_status
+Can you find my order?,order_status
+Where's my package right now?,order_status
+Has my order been dispatched from the warehouse?,order_status
+"I am waiting for my order, when will it come?",order_status
+Track my order please,order_status
+Is my backpack order on its way?,order_status
+What's the current location of my shipment?,order_status
+Can you cancel order ORD1010 for me?,order_cancellation
+I want to cancel the smart watch I ordered,order_cancellation
+Please cancel my order immediately,order_cancellation
+How do I cancel an item I ordered yesterday?,order_cancellation
+I need to cancel my purchase,order_cancellation
+"Cancel my order, I don't want it",order_cancellation
+I want to cancel this order,order_cancellation
+Cancel the yoga mat order,order_cancellation
+Can I cancel my order before it is shipped?,order_cancellation
+Help me cancel an order,order_cancellation
+I'd like to cancel the order I just placed,order_cancellation
+Kindly cancel order number ORD1002,order_cancellation
+"I don't want the product, please cancel the order",order_cancellation
+I need to cancel because I ordered the wrong size,order_cancellation
+Cancel order please,order_cancellation
+Is cancellation free?,order_cancellation
+How do I cancel order on the app?,order_cancellation
+Please cancel my pending order,order_cancellation
+"I made a mistake while ordering, cancel it",order_cancellation
+Do you charge for cancelling an order?,order_cancellation
+Want to cancel my order,order_cancellation
+I wish to cancel my order,order_cancellation
+I want to cancel the earbuds order,order_cancellation
+Can my order still be cancelled?,order_cancellation
+Please cancel the item from my order,order_cancellation
+When will my refund be credited?,refund_request
+I am still waiting for my refund,refund_request
+My refund for the returned item hasn't come,refund_request
+Has the refund for ORD1007 been completed?,refund_request
+I want to know about my refund,refund_request
+How many days will the refund take?,refund_request
+Refund status please,refund_request
+Can you check my refund?,refund_request
+I want my money refunded,refund_request
+I cancelled the order but did not get my refund,refund_request
+My refund still shows pending,refund_request
+The refund is not in my bank account,refund_request
+Where can I see my refund status?,refund_request
+When do I get back the money for my cancelled order?,refund_request
+How do refunds work for UPI payments?,refund_request
+Refund my amount please,refund_request
+I need my money back for the returned shoes,refund_request
+Is the refund processed to my card?,refund_request
+My refund has been delayed for weeks,refund_request
+Please give me a refund,refund_request
+I haven't received the refund yet,refund_request
+refund not credited,refund_request
+Will I get a full refund?,refund_request
+Where is the money for my refund?,refund_request
+How do I get my money back?,refund_request
+My payment did not go through,payment_issues
+Money was deducted but my order failed,payment_issues
+Why did my payment fail?,payment_issues
+I can't pay with my credit card,payment_issues
+The UPI transaction failed,payment_issues
+I was charged extra on my card,payment_issues
+"Payment deducted twice, please help",payment_issues
+Do you accept debit cards?,payment_issues
+Which payment options are available?,payment_issues
+Can I pay by cash on delivery?,payment_issues
+Is EMI available on this order?,payment_issues
+My card payment keeps failing,payment_issues
+The amount got debited from my bank but the order was not placed,payment_issues
+Payment error at checkout,payment_issues
+Can I pay with net banking?,payment_issues
+I was charged Rs 999 but the price is Rs 899,payment_issues
+How do I pay for my order with UPI?,payment_issues
+Payment is pending for a long time,payment_issues
+Transaction failed but money debited,payment_issues
+Unable to complete the payment,payment_issues
+Do you take wallet payments?,payment_issues
+My payment was declined by the bank,payment_issues
+Is it possible to pay later?,payment_issues
+Can I split the payment?,payment_issues
+I see a duplicate charge on my statement,payment_issues
+Tell me more about the bluetooth speaker,product_information
+What is the price of the wireless earbuds?,product_information
+Is the fitness band waterproof?,product_information
+Do you have the running shoes in size 9?,product_information
+What features does the smart watch have?,product_information
+How much is the power bank?,product_information
+Is the coffee maker available?,product_information
+Does the backpack fit a 15 inch laptop?,product_information
+What are the colours of the smart watch?,product_information
+Is the yoga mat in stock?,product_information
+Tell me about the headphones,product_information
+What is the battery life of the smart watch?,product_information
+Specs of the power bank please,product_information
+Do the earbuds have noise cancellation?,product_information
+What is the warranty on the headphones?,product_information
+Is the t-shirt pure cotton?,product_information
+How many cups does the coffee maker make?,product_information
+Is this product available in other colours?,product_information
+Price of running shoes,product_information
+Can you tell me about this product?,product_information
+Does the speaker support bluetooth 5.0?,product_information
+What is the size of the yoga mat?,product_information
+Is the smart watch compatible with iPhone?,product_information
+What products do you sell?,product_information
+Do you have earphones in stock?,product_information
+My delivery is late by four days,delivery_issues
+The order says delivered but I never got it,delivery_issues
+The courier did not deliver my package,delivery_issues
+My package is damaged,delivery_issues
+Delivery person left without delivering,delivery_issues
+I want to change my shipping address,delivery_issues
+My order was delivered to someone else,delivery_issues
+The delivery has been delayed many times,delivery_issues
+Why hasn't my package been delivered yet?,delivery_issues
+The parcel never reached me,delivery_issues
+Shipment stuck at the courier hub,delivery_issues
+My order was supposed to arrive yesterday,delivery_issues
+The delivery agent was very rude,delivery_issues
+Package delivered but box was open,delivery_issues
+Can you deliver to a different address?,delivery_issues
+Delivery got cancelled by the courier,delivery_issues
+My order is very late,delivery_issues
+I did not receive my parcel,delivery_issues
+Courier is not responding to my calls,delivery_issues
+Reschedule my delivery please,delivery_issues
+Delivery is delayed beyond the promised date,delivery_issues
+My package shows in transit for many days,delivery_issues
+Can I change the delivery time?,delivery_issues
+Items missing from my delivery,delivery_issues
+I was not home when the delivery came,delivery_issues
+I want to return the earbuds,return_request
+How can I return my order?,return_request
+Can I return this item?,return_request
+I received a broken product,return_request
+I want to exchange my shoes for another size,return_request
+"The product is defective, I want a return",return_request
+Please return my order ORD1025,return_request
+What is the return period?,return_request
+I need to return a damaged item,return_request
+Can I get a replacement for this?,return_request
+How to raise a return request?,return_request
+"The item doesn't match the description, I'm returning it",return_request
+I want to return the coffee maker,return_request
+Return my t-shirt please,return_request
+"The product is not working, can I return it?",return_request
+I want an exchange,return_request
+"Wrong product delivered, I want to return it",return_request
+Return policy for clothes,return_request
+How do I send the product back?,return_request
+When will my return be picked up?,return_request
+I'd like to return an item,return_request
+"The size doesn't fit, I want to return it",return_request
+Can I return the product after 10 days?,return_request
+I want a replacement for the wrong item,return_request
+Return this order,return_request
+I can't remember my password,account_issues
+Unable to login to my account,account_issues
+My OTP is not coming,account_issues
+How do I change my mobile number?,account_issues
+My account is blocked,account_issues
+I want to delete my account,account_issues
+Forgot my login password,account_issues
+My login is not working,account_issues
+I need to update my email,account_issues
+How do I sign up?,account_issues
+Password reset not working,account_issues
+I am locked out of my account,account_issues
+Someone hacked my account,account_issues
+How can I change my account details?,account_issues
+Not able to sign in,account_issues
+I want to change my name on my account,account_issues
+Verification code not received,account_issues
+My account was suspended,account_issues
+Help me recover my account,account_issues
+How to reset password?,account_issues
+I want to close my account,account_issues
+Account login error,account_issues
+Can't access my profile,account_issues
+How do I update my address in my profile?,account_issues
+I need to change the password of my account,account_issues
+What are your working hours?,general_enquiry
+When is customer support available?,general_enquiry
+What time does customer care open?,general_enquiry
+How do I contact you?,general_enquiry
+Can I talk to customer care on the phone?,general_enquiry
+Give me your support email,general_enquiry
+What is your helpline number?,general_enquiry
+Do you deliver outside India?,general_enquiry
+Can you ship to the USA?,general_enquiry
+How much do you charge for shipping?,general_enquiry
+Is shipping free?,general_enquiry
+Is there a delivery charge?,general_enquiry
+My coupon is not applying,general_enquiry
+How do I use a promo code?,general_enquiry
+Are there any discount offers?,general_enquiry
+Can I buy a gift card?,general_enquiry
+How do I redeem a gift voucher?,general_enquiry
+Do you have a store near me?,general_enquiry
+Can I visit your shop?,general_enquiry
+Is your website safe to use?,general_enquiry
+How do you use my personal data?,general_enquiry
+Is there an app for ShopEase?,general_enquiry
+Where can I download your app?,general_enquiry
+What do you sell?,general_enquiry
+What can I ask you?,general_enquiry
+Tell me about ShopEase,general_enquiry
+Who are you?,general_enquiry
+How do I become a member?,general_enquiry
+Do you have any sale going on?,general_enquiry
+How do I leave a review?,general_enquiry
+Can I order in bulk?,general_enquiry
+Where is your head office?,general_enquiry
+Is there a referral program?,general_enquiry
+Do you offer gift wrapping services?,general_enquiry
+How do I get an invoice for my purchase?,general_enquiry
+"Hi, good morning",greeting
+"Hello, I need help",greeting
+Hey there,greeting
+"Hi, anyone there?",greeting
+Hello hello,greeting
+"Hey, can you help?",greeting
+Hi support,greeting
+Good morning team,greeting
+"Hey, I have a doubt",greeting
+Hello sir,greeting
+Hi bot,greeting
+"Hey, good evening",greeting
+Hello ShopEase,greeting
+"Hi, I need some help with something",greeting
+Hey there assistant,greeting
+"Hello, good afternoon",greeting
+"Hi, are you there?",greeting
+"Hello, can I ask something?",greeting
+Heyy,greeting
+Hi hi,greeting
+"Thanks, bye",goodbye
+Thank you very much,goodbye
+Thanks for helping me,goodbye
+"Okay, thank you",goodbye
+"Bye, have a good day",goodbye
+"Thanks, goodbye",goodbye
+Many thanks,goodbye
+"Thank you, that helps",goodbye
+Ok bye,goodbye
+Thanks again,goodbye
+"Great, thanks a lot",goodbye
+Bye for now,goodbye
+Thank you for your time,goodbye
+"Thanks, I'm good now",goodbye
+"That's it, thank you",goodbye
+Thanks for the quick help,goodbye
+Goodbye and thank you,goodbye
+"Thank you, have a nice day",goodbye
+"See you later, thanks",goodbye
+Ok thank you so much,goodbye
+Connect me to a human agent,human_agent
+I want to speak to a customer care agent,human_agent
+Can I talk to a person?,human_agent
+Transfer this chat to a human,human_agent
+I need human support,human_agent
+Let me talk to an executive,human_agent
+Please connect me with a real agent,human_agent
+I want to talk to your support team,human_agent
+Can a human help me?,human_agent
+Talk to a human,human_agent
+Get me a real person,human_agent
+I want to escalate this,human_agent
+Please have someone call me,human_agent
+Connect to agent,human_agent
+I need to speak with a manager,human_agent
+Representative please,human_agent
+Can I chat with a live agent?,human_agent
+I'd like to speak to someone from customer service,human_agent
+Escalate to a human,human_agent
+"I don't want the bot, I want a person",human_agent
